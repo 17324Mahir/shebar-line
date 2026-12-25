@@ -44,9 +44,9 @@ function Header() {
       {PRODUCT(path) && (
         <div className="border-t border-line bg-paper">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2 text-sm">
-            <span className="mr-auto text-muted">Synthetic data. Sample rules, not clinical guidance.</span>
-            <label className="flex items-center gap-2">Acting as
-              <select className="min-h-11 max-w-52 rounded-lg border border-[#8a9a96] bg-white px-2" value={state?.currentUserId ?? ""} disabled={!state} onChange={(e) => setUser(e.target.value)}>
+            <span className="mr-auto basis-full text-muted sm:basis-auto">Synthetic data. Sample rules, not clinical guidance.</span>
+            <label className="flex min-w-0 flex-1 items-center gap-2 sm:flex-none"><span className="shrink-0">Acting as</span>
+              <select className="min-h-11 w-full min-w-0 rounded-lg border border-[#8a9a96] bg-white px-2" value={state?.currentUserId ?? ""} disabled={!state} onChange={(e) => setUser(e.target.value)}>
                 {state ? state.users.filter((u) => u.active).map((u) => <option key={u.id} value={u.id}>{u.name} ({u.role})</option>) : <option value="">Loading</option>}
               </select>
             </label>
