@@ -149,6 +149,13 @@ function useClinicValue() {
       });
       return aliasOf(s, next.visitId);
     },
+    retriage(visitId: string) {
+      update((s) => {
+        const v = s.visits.find((x) => x.id === visitId)!;
+        v.status = "awaiting"; v.heldBehind = []; delete s.triage[visitId];
+        log(s, `Returned ${aliasOf(s, visitId)} to triage`, "Awaiting triage");
+      });
+    },
     finish(visitId: string) { update((s) => { s.visits.find((v) => v.id === visitId)!.status = "done"; log(s, `Finished visit for ${aliasOf(s, visitId)}`, "Done"); }); },
     notPresent(visitId: string): string {
       let msg = "";

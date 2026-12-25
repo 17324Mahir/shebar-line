@@ -1,4 +1,4 @@
-import { candidateRules, vitalsMissing } from "./rules";
+import { candidateRules, vitalsMissing } from "./rules.ts";
 import type { TriageInput } from "./types";
 
 export const MODEL = "anthropic/claude-haiku-5.5";

@@ -1,3 +1,5 @@
-export default function Page() {
-  return <main className="p-6"><h1>Launch plan</h1><p>Shebar Line is being built. This page is next.</p></main>;
-}
+import type { Metadata } from "next";
+import { ContentPage } from "@/components/content-page";
+import { CONTENT } from "@/lib/content";
+export const metadata: Metadata = { title: `${CONTENT.launch.title} | Shebar Line` };
+export default function Page() { return <ContentPage content={CONTENT.launch} />; }
