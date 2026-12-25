@@ -20,7 +20,8 @@ export default function Page() {
             </li>);
         })}
       </ol>
-      <p className="mt-5 text-muted">Start from fresh sample data at any time with Reset demo at the top of the product pages.</p>
+      <p className="mt-5 text-muted">Triage suggestions on this site come from the rule engine today, because the AI model is not switched on for this account yet. Each suggestion shows its source.</p>
+      <p className="mt-2 text-muted">Start from fresh sample data at any time with Reset demo at the top of the product pages.</p>
     </>
   );
 }

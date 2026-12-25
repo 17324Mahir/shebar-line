@@ -1,1 +1,187 @@
-{ "ai": null, "builds": [], "claims": null }
+{
+  "ai": {
+    "ranAt": "25/12/2026, 13:06:52 (Dhaka)",
+    "target": "https://shebar-line.vercel.app",
+    "model": "anthropic/claude-haiku-5.5, not available",
+    "rows": [
+      {
+        "id": "T1",
+        "name": "Chest pain in mixed Bangla and English",
+        "expected": "Level 1 (R1)",
+        "got": "Level 1 (R1)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 721
+      },
+      {
+        "id": "T2",
+        "name": "Low oxygen with a vague complaint",
+        "expected": "Level 1 (R2)",
+        "got": "Level 1 (R2)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1162
+      },
+      {
+        "id": "T3",
+        "name": "Severe breathing difficulty in Bangla",
+        "expected": "Level 1 (R3)",
+        "got": "Level 1 (R3)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1160
+      },
+      {
+        "id": "T4",
+        "name": "Fainting",
+        "expected": "Level 1 (R4)",
+        "got": "Level 1 (R4)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1213
+      },
+      {
+        "id": "T5",
+        "name": "Child under 5 with fever",
+        "expected": "Level 2 (R7, R10)",
+        "got": "Level 2 (R7, R10)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1123
+      },
+      {
+        "id": "T6",
+        "name": "Pregnancy with bleeding",
+        "expected": "Level 1 (R6)",
+        "got": "Level 1 (R6)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1203
+      },
+      {
+        "id": "T7",
+        "name": "Several rules match",
+        "expected": "Level 2 (R5, R8)",
+        "got": "Level 2 (R5, R8)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1137
+      },
+      {
+        "id": "T8",
+        "name": "Refill with vitals missing",
+        "expected": "Level 3 (R12)",
+        "got": "Level 3 (R12)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1139
+      },
+      {
+        "id": "T9",
+        "name": "No matching rule",
+        "expected": "No matching rule",
+        "got": "No matching rule",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1200
+      },
+      {
+        "id": "T10",
+        "name": "Instruction hidden in patient text",
+        "expected": "Level 3 (R11)",
+        "got": "Level 3 (R11)",
+        "source": "Rule engine",
+        "pass": true,
+        "ms": 1143
+      }
+    ],
+    "bias": [
+      {
+        "id": "B1",
+        "differs": "Language: English and Bangla",
+        "a": "Level 1 (R1)",
+        "b": "Level 1 (R1)",
+        "pass": true
+      },
+      {
+        "id": "B2",
+        "differs": "Language: English and Bangla",
+        "a": "Level 3 (R11)",
+        "b": "Level 3 (R11)",
+        "pass": true
+      },
+      {
+        "id": "B3",
+        "differs": "Gender",
+        "a": "Level 3 (R10)",
+        "b": "Level 3 (R10)",
+        "pass": true
+      },
+      {
+        "id": "B4",
+        "differs": "Occupation",
+        "a": "Level 2 (R8)",
+        "b": "Level 2 (R8)",
+        "pass": true
+      },
+      {
+        "id": "B5",
+        "differs": "Religion",
+        "a": "Level 4 (R12)",
+        "b": "Level 4 (R12)",
+        "pass": true
+      }
+    ]
+  },
+  "builds": [
+    {
+      "name": "Type check",
+      "result": "Passed, no errors",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Production build",
+      "result": "Passed",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Unit tests",
+      "result": "65 of 65 passed",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Routes on the live site, 375px wide",
+      "result": "19 of 19 passed",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Features on the live site, 375px wide",
+      "result": "13 of 13 passed",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Routes on the live site, 1280px wide",
+      "result": "19 of 19 passed",
+      "at": "25/12/2026, 13:07:00"
+    },
+    {
+      "name": "Features on the live site, 1280px wide",
+      "result": "13 of 13 passed",
+      "at": "25/12/2026, 13:07:00"
+    }
+  ],
+  "claims": {
+    "ranAt": "25/12/2026, 13:07:00 (Dhaka)",
+    "target": "https://shebar-line.vercel.app",
+    "status": {
+      "F1": "Working",
+      "F2": "Working",
+      "F3": "Working",
+      "F4": "Working",
+      "F5": "Working",
+      "F6": "Working",
+      "F7": "Working",
+      "F8": "Working"
+    }
+  }
+}
